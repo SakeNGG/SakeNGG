@@ -20,17 +20,13 @@
 
 ## Quem sou
 
-Dev brasileiro, formado e especialista em segurança, desenvolvimento de exploits e engenharia reversa — e criador do NaMarra Coda. Acordado até tarde, construindo software que eu mesmo quero usar.
+Meu nome é Nek4s, também conhecido como SakeNGG. Sou dev brasileiro e trabalho com segurança, desenvolvimento de exploits e engenharia reversa. Sempre fui o cara que desmonta a coisa pra ver como ela funciona — e depois tenta fazer melhor.
 
-Gosto de aplicativo desktop que abre rápido, resolve o que promete e não enche o saco. O **NaMarra Coda** nasceu disso: um ambiente de trabalho com IA para Windows, em português do Brasil, denso de informação, escuro de verdade e com uma capivara chamada Marrento morando no canto da tela.
+O **NaMarra Coda** veio um pouco disso. Eu queria um app de IA pro Windows que eu tivesse vontade de abrir todo dia: em português, escuro, rápido e sem um monte de coisa que eu não pedi. Fui fazendo na marra, com bastante vibe coding e revisando cada parte na mão. O resultado tá aí no repositório, e não pretendo parar nele.
 
-Trabalho no **vibe coding**: IA no volante, mão no código e olho no resultado. Também mexo com **segurança**, **exploit development** e **reverse engineering** — entender a máquina por baixo, do metal pra cima, antes de mandar ela fazer o que eu quero.
+Sou eu que toco a **NaMarra Infinite**, o nome que assina o projeto. O NaMarra Coda é o mais recente, mas tem mais coisa na fila — conforme fica pronta, aparece por aqui.
 
-Também estou por trás da **NaMarra Infinite**, o nome que assina o projeto. E o NaMarra Coda é só o mais recente: tenho outros projetos no forno, e este perfil é onde eles vão aparecer primeiro.
-
-- **No momento:** construindo e refinando o NaMarra Coda (build atual **1.1.4**) e tocando outros projetos em paralelo.
-- **Foco:** vibe coding, segurança, exploit dev, reverse engineering, aplicativos desktop, IA e UI/UX dark-first.
-- **Idioma:** PT-BR, sem meia tinta.
+Hoje o foco é o NaMarra Coda 1.1.4 e os próximos projetos. Fora do teclado, o idioma é o PT-BR.
 
 ---
 
