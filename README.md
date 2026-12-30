@@ -20,13 +20,17 @@
 
 ## Quem sou
 
-Meu nome é Nek4s, também conhecido como SakeNGG. Sou dev brasileiro e trabalho com segurança, desenvolvimento de exploits e engenharia reversa. Sempre fui o cara que desmonta a coisa pra ver como ela funciona — e depois tenta fazer melhor.
+Sou programador brasileiro, formado, e trabalho com **segurança de software, desenvolvimento de exploits e engenharia reversa**. Sempre gostei de entender como o software funciona por baixo: abro o executável, leio o que ele faz, desmonto a interface. É a mesma curiosidade que puxa meus projetos.
 
-O **NaMarra Coda** veio um pouco disso. Eu queria um app de IA pro Windows que eu tivesse vontade de abrir todo dia: em português, escuro, rápido e sem um monte de coisa que eu não pedi. Fui fazendo na marra, com bastante vibe coding e revisando cada parte na mão. O resultado tá aí no repositório, e não pretendo parar nele.
+### NaMarra Coda
 
-Sou eu que toco a **NaMarra Infinite**, o nome que assina o projeto. O NaMarra Coda é o mais recente, mas tem mais coisa na fila — conforme fica pronta, aparece por aqui.
+O **NaMarra Coda** é meu ambiente de desenvolvimento com IA pro Windows. Queria juntar chat, terminal e contexto de trabalho numa interface só, em português, e acabei fazendo eu mesmo. Tem versão desktop e CLI com o mesmo perfil, mais de 4 mil skills no catálogo, agentes, integração com MCP, memória por projeto, análise da estrutura da pasta e um painel de uso com atividade e tokens por sessão. Os temas são meus, e tem o **Coda Hacker**, a capivara dev em pixel art.
 
-Hoje o foco é o NaMarra Coda 1.1.4 e os próximos projetos. Fora do teclado, o idioma é o PT-BR.
+Agora tô trabalhando na próxima interface do NaMarra Coda — do Dashboard ao chat, incluindo o mascote reagindo aos estados do app.
+
+### NaMarra Infinite
+
+**NaMarra Infinite** é o nome que assina meus projetos. Aqui no perfil fica o NaMarra Coda e o que eu publicar depois.
 
 ---
 
