@@ -34,10 +34,6 @@ Agora tô trabalhando na próxima interface do NaMarra Coda — do Dashboard ao 
 
 ## Projeto em destaque
 
-<a href="https://github.com/SakeNGG/NaMarraCoda">
-  <img src="https://raw.githubusercontent.com/SakeNGG/NaMarraCoda/main/screenshots/02-dashboard.png" alt="NaMarra Coda — Dashboard" width="100%" />
-</a>
-
 ### NaMarra Coda
 
 Ambiente desktop para Windows com área de trabalho de IA, dashboard de uso real, projetos, marketplace de prompts e jailbreaks, 4.779 skills indexadas, 28 agentes e 19 temas.
