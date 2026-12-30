@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Nek4s — SakeNGG" width="100%" />
+  <img src="./assets/banner.png" alt="Nek4s · @SakeNGG" width="100%" />
 </div>
-
-<h1 align="center">Nek4s</h1>
 
 <p align="center">
   <b>SakeNGG</b> · dev atrás do <b>NaMarra Infinite</b> e do <b>NaMarra Coda</b>.<br/>
